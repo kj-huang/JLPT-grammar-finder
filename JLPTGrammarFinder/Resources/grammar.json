@@ -1,0 +1,280 @@
+[
+  {
+    "id": "n5_teiru",
+    "pattern": "〜ている",
+    "level": "N5",
+    "meaning": "表示動作正在進行，或狀態的持續。",
+    "structure": "動詞て形 + いる",
+    "markers": ["ている", "ています", "てる", "ています"],
+    "related": ["n5_tai", "n5_kara"],
+    "examples": [
+      { "japanese": "今、本を読んでいます。", "reading": "いま、ほんをよんでいます。", "chinese": "我現在正在看書。" },
+      { "japanese": "彼は東京に住んでいる。", "reading": "かれはとうきょうにすんでいる。", "chinese": "他住在東京。" }
+    ],
+    "vocabulary": [
+      { "word": "読む", "reading": "よむ", "meaning": "閱讀", "category": "考試", "level": "N5" },
+      { "word": "住む", "reading": "すむ", "meaning": "居住", "category": "日常", "level": "N5" }
+    ]
+  },
+  {
+    "id": "n5_tai",
+    "pattern": "〜たい",
+    "level": "N5",
+    "meaning": "表示說話者的願望、想做某事。",
+    "structure": "動詞ます形語幹 + たい",
+    "markers": ["たいです", "たい", "たくない", "たかった"],
+    "related": ["n5_teiru", "n4_kotogadekiru"],
+    "examples": [
+      { "japanese": "日本へ行きたいです。", "reading": "にほんへいきたいです。", "chinese": "我想去日本。" },
+      { "japanese": "水が飲みたい。", "reading": "みずがのみたい。", "chinese": "我想喝水。" }
+    ],
+    "vocabulary": [
+      { "word": "行く", "reading": "いく", "meaning": "去", "category": "考試", "level": "N5" },
+      { "word": "飲む", "reading": "のむ", "meaning": "喝", "category": "日常", "level": "N5" }
+    ]
+  },
+  {
+    "id": "n5_kara",
+    "pattern": "〜から",
+    "level": "N5",
+    "meaning": "表示原因、理由。",
+    "structure": "普通形／丁寧形 + から",
+    "markers": ["から"],
+    "related": ["n4_node", "n2_tame"],
+    "examples": [
+      { "japanese": "寒いから、窓を閉めます。", "reading": "さむいから、まどをしめます。", "chinese": "因為很冷，所以關窗。" }
+    ],
+    "vocabulary": [
+      { "word": "寒い", "reading": "さむい", "meaning": "寒冷的", "category": "日常", "level": "N5" }
+    ]
+  },
+  {
+    "id": "n4_nakereba",
+    "pattern": "〜なければならない",
+    "level": "N4",
+    "meaning": "表示義務、必須要做某事。",
+    "structure": "動詞ない形（去い）+ ければならない",
+    "markers": ["なければならない", "なければなりません", "なきゃ", "なくてはならない", "なくてはいけない"],
+    "related": ["n3_bekida", "n3_hazu"],
+    "examples": [
+      { "japanese": "明日までに宿題をしなければならない。", "reading": "あしたまでにしゅくだいをしなければならない。", "chinese": "明天之前必須完成作業。" }
+    ],
+    "vocabulary": [
+      { "word": "宿題", "reading": "しゅくだい", "meaning": "作業", "category": "考試", "level": "N5" },
+      { "word": "提出", "reading": "ていしゅつ", "meaning": "提交", "category": "考試", "level": "N3" }
+    ]
+  },
+  {
+    "id": "n4_kotogadekiru",
+    "pattern": "〜ことができる",
+    "level": "N4",
+    "meaning": "表示能力或可能性，能夠做某事。",
+    "structure": "動詞辭書形 + ことができる",
+    "markers": ["ことができる", "ことができます", "ことができ"],
+    "related": ["n4_nakereba", "n3_bekida"],
+    "examples": [
+      { "japanese": "彼は漢字を読むことができる。", "reading": "かれはかんじをよむことができる。", "chinese": "他能夠讀漢字。" }
+    ],
+    "vocabulary": [
+      { "word": "漢字", "reading": "かんじ", "meaning": "漢字", "category": "考試", "level": "N5" }
+    ]
+  },
+  {
+    "id": "n4_souda_denbun",
+    "pattern": "〜そうだ（傳聞）",
+    "level": "N4",
+    "meaning": "表示傳聞，聽說某事。",
+    "structure": "普通形 + そうだ",
+    "markers": ["そうです", "そうだ"],
+    "related": ["n3_youda", "n3_rashii"],
+    "examples": [
+      { "japanese": "天気予報によると、明日は雨が降るそうだ。", "reading": "てんきよほうによると、あしたはあめがふるそうだ。", "chinese": "根據天氣預報，聽說明天會下雨。" }
+    ],
+    "vocabulary": [
+      { "word": "天気予報", "reading": "てんきよほう", "meaning": "天氣預報", "category": "日常", "level": "N4" }
+    ]
+  },
+  {
+    "id": "n4_node",
+    "pattern": "〜ので",
+    "level": "N4",
+    "meaning": "表示原因、理由，語氣較客觀禮貌。",
+    "structure": "普通形（な形・名詞 + な）+ ので",
+    "markers": ["ので"],
+    "related": ["n5_kara", "n2_tame"],
+    "examples": [
+      { "japanese": "用事があるので、先に帰ります。", "reading": "ようじがあるので、さきにかえります。", "chinese": "因為有事，我先回去了。" }
+    ],
+    "vocabulary": [
+      { "word": "用事", "reading": "ようじ", "meaning": "事情、要事", "category": "日常", "level": "N4" }
+    ]
+  },
+  {
+    "id": "n3_youda",
+    "pattern": "〜ようだ",
+    "level": "N3",
+    "meaning": "表示根據觀察的推測，好像、似乎。",
+    "structure": "普通形 + ようだ／名詞 + のようだ",
+    "markers": ["ようだ", "ようです", "ような", "ように"],
+    "related": ["n3_rashii", "n4_souda_denbun"],
+    "examples": [
+      { "japanese": "誰かいるようだ。", "reading": "だれかいるようだ。", "chinese": "好像有人在。" }
+    ],
+    "vocabulary": [
+      { "word": "誰か", "reading": "だれか", "meaning": "某人", "category": "日常", "level": "N5" }
+    ]
+  },
+  {
+    "id": "n3_rashii",
+    "pattern": "〜らしい",
+    "level": "N3",
+    "meaning": "表示根據外部資訊的推測，似乎、聽說。",
+    "structure": "普通形（名詞・な形去だ）+ らしい",
+    "markers": ["らしい", "らしいです"],
+    "related": ["n3_youda", "n4_souda_denbun"],
+    "examples": [
+      { "japanese": "彼はもう帰ったらしい。", "reading": "かれはもうかえったらしい。", "chinese": "他好像已經回去了。" }
+    ],
+    "vocabulary": [
+      { "word": "帰る", "reading": "かえる", "meaning": "回去", "category": "考試", "level": "N5" }
+    ]
+  },
+  {
+    "id": "n3_bekida",
+    "pattern": "〜べきだ",
+    "level": "N3",
+    "meaning": "表示理應、應該做某事（強烈的建議或義務）。",
+    "structure": "動詞辭書形 + べきだ",
+    "markers": ["べきだ", "べきです", "べきではない", "べき"],
+    "related": ["n4_nakereba", "n3_hazu"],
+    "examples": [
+      { "japanese": "約束は守るべきだ。", "reading": "やくそくはまもるべきだ。", "chinese": "應該遵守約定。" }
+    ],
+    "vocabulary": [
+      { "word": "約束", "reading": "やくそく", "meaning": "約定", "category": "考試", "level": "N4" },
+      { "word": "守る", "reading": "まもる", "meaning": "遵守、保護", "category": "考試", "level": "N4" }
+    ]
+  },
+  {
+    "id": "n3_hazu",
+    "pattern": "〜はずだ",
+    "level": "N3",
+    "meaning": "表示按理推斷，照理說應該會如此。",
+    "structure": "普通形 + はずだ",
+    "markers": ["はずだ", "はずです", "はずがない", "はず"],
+    "related": ["n3_bekida", "n3_youda"],
+    "examples": [
+      { "japanese": "彼はもう着いているはずだ。", "reading": "かれはもうついているはずだ。", "chinese": "他照理說應該已經到了。" }
+    ],
+    "vocabulary": [
+      { "word": "着く", "reading": "つく", "meaning": "抵達", "category": "考試", "level": "N4" }
+    ]
+  },
+  {
+    "id": "n2_tame",
+    "pattern": "〜ため（に）",
+    "level": "N2",
+    "meaning": "表示目的或原因。",
+    "structure": "動詞辭書形／名詞 + の + ため（に）",
+    "markers": ["ために", "ため"],
+    "related": ["n5_kara", "n4_node"],
+    "examples": [
+      { "japanese": "健康のために毎朝走っています。", "reading": "けんこうのためにまいあさはしっています。", "chinese": "為了健康，每天早上跑步。" }
+    ],
+    "vocabulary": [
+      { "word": "健康", "reading": "けんこう", "meaning": "健康", "category": "考試", "level": "N3" }
+    ]
+  },
+  {
+    "id": "n2_nimokakawarazu",
+    "pattern": "〜にもかかわらず",
+    "level": "N2",
+    "meaning": "表示逆接，儘管／雖然如此卻……。",
+    "structure": "普通形・名詞 + にもかかわらず",
+    "markers": ["にもかかわらず"],
+    "related": ["n2_monono", "n2_kuseni"],
+    "examples": [
+      { "japanese": "雨にもかかわらず、試合は行われた。", "reading": "あめにもかかわらず、しあいはおこなわれた。", "chinese": "儘管下雨，比賽仍照常舉行。" }
+    ],
+    "vocabulary": [
+      { "word": "試合", "reading": "しあい", "meaning": "比賽", "category": "考試", "level": "N3" },
+      { "word": "行う", "reading": "おこなう", "meaning": "舉行、進行", "category": "考試", "level": "N2" }
+    ]
+  },
+  {
+    "id": "n2_monono",
+    "pattern": "〜ものの",
+    "level": "N2",
+    "meaning": "表示逆接，雖然……但是……。",
+    "structure": "普通形 + ものの",
+    "markers": ["ものの"],
+    "related": ["n2_nimokakawarazu", "n2_kuseni"],
+    "examples": [
+      { "japanese": "免許は取ったものの、運転する機会がない。", "reading": "めんきょはとったものの、うんてんするきかいがない。", "chinese": "雖然拿到了駕照，卻沒有開車的機會。" }
+    ],
+    "vocabulary": [
+      { "word": "免許", "reading": "めんきょ", "meaning": "執照、駕照", "category": "考試", "level": "N2" }
+    ]
+  },
+  {
+    "id": "n2_kuseni",
+    "pattern": "〜くせに",
+    "level": "N2",
+    "meaning": "表示逆接並帶有責備、不滿的語氣。",
+    "structure": "普通形 + くせに",
+    "markers": ["くせに"],
+    "related": ["n2_monono", "n2_nimokakawarazu"],
+    "examples": [
+      { "japanese": "知っているくせに、教えてくれない。", "reading": "しっているくせに、おしえてくれない。", "chinese": "明明知道卻不告訴我。" }
+    ],
+    "vocabulary": [
+      { "word": "教える", "reading": "おしえる", "meaning": "教、告知", "category": "考試", "level": "N5" }
+    ]
+  },
+  {
+    "id": "n1_zaruwoenai",
+    "pattern": "〜ざるを得ない",
+    "level": "N1",
+    "meaning": "表示不得不、別無選擇只能如此。",
+    "structure": "動詞ない形（去ない）+ ざるを得ない（する→せざるを得ない）",
+    "markers": ["ざるを得ない", "ざるをえない"],
+    "related": ["n4_nakereba", "n1_wakenihaikanai"],
+    "examples": [
+      { "japanese": "台風のため、出発を延期せざるを得ない。", "reading": "たいふうのため、しゅっぱつをえんきせざるをえない。", "chinese": "因為颱風，不得不延後出發。" }
+    ],
+    "vocabulary": [
+      { "word": "延期", "reading": "えんき", "meaning": "延期", "category": "考試", "level": "N2" },
+      { "word": "出発", "reading": "しゅっぱつ", "meaning": "出發", "category": "日常", "level": "N4" }
+    ]
+  },
+  {
+    "id": "n1_wakenihaikanai",
+    "pattern": "〜わけにはいかない",
+    "level": "N1",
+    "meaning": "表示因情理、立場而不能那麼做。",
+    "structure": "動詞辭書形 + わけにはいかない",
+    "markers": ["わけにはいかない", "わけにはいきません"],
+    "related": ["n1_zaruwoenai", "n3_bekida"],
+    "examples": [
+      { "japanese": "大事な会議だから、休むわけにはいかない。", "reading": "だいじなかいぎだから、やすむわけにはいかない。", "chinese": "因為是重要的會議，不能請假。" }
+    ],
+    "vocabulary": [
+      { "word": "会議", "reading": "かいぎ", "meaning": "會議", "category": "考試", "level": "N4" }
+    ]
+  },
+  {
+    "id": "n1_tsutsu",
+    "pattern": "〜つつ（も）",
+    "level": "N1",
+    "meaning": "表示一邊……一邊……，或逆接「雖然……卻」。",
+    "structure": "動詞ます形語幹 + つつ（も）",
+    "markers": ["つつも", "つつ"],
+    "related": ["n2_monono"],
+    "examples": [
+      { "japanese": "悪いと知りつつも、嘘をついてしまった。", "reading": "わるいとしりつつも、うそをついてしまった。", "chinese": "明知道不好，卻還是說了謊。" }
+    ],
+    "vocabulary": [
+      { "word": "嘘", "reading": "うそ", "meaning": "謊言", "category": "日常", "level": "N4" }
+    ]
+  }
+]
